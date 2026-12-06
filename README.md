@@ -2,8 +2,6 @@
 "Machine Learning projects featuring Data Preprocessing, Binary Classification using Logistic Regression, and Ensemble Learning with Random Forest Classifier."
 # ML-PROJECTS
 
-Machine Learning projects featuring Data Preprocessing, Binary Classification using Logistic Regression, and Ensemble Learning with Random Forest Classifier on the Iris dataset.
-
 ## Repository Contents
 
 * **`level_2_task_1.ipynb`** – Data Preprocessing & Binary Classification using **Logistic Regression**
